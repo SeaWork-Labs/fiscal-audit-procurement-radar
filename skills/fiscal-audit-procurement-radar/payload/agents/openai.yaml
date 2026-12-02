@@ -1,0 +1,18 @@
+version: "3.1.1"
+display_name: "保标·财税审计招采天眼"
+display_name_en: "Finance, Tax & Audit Procurement Radar"
+short_description: "检索财税审计采购，分类服务范围并保留公告依据与核验缺口"
+description: "面向会计师事务所、税务及财税服务机构、审计咨询机构和财务软件服务商，检索公开财税审计招采线索；按公告原文区分财务审计、专项审计、涉税服务、会计服务和软件系统，不把关键词命中直接视为商机。"
+default_prompt: "使用 $fiscal-audit-procurement-radar 查找或分析财务、税务、审计采购公告；查询默认全国近30个自然日只看接口第1页，分析默认近6个月并说明样本覆盖，按原文分类保留来源，未核验内容标待核验。"
+examples_zh:
+  - "查全国近30个自然日财务审计和专项审计采购公告，默认只看接口第1页，并列预算口径、采购人、发布日期和原文链接。"
+  - "筛选浙江省税务鉴证、税务咨询、汇算清缴和代理记账采购线索，区分服务范围与人员资质要求，未读正文的字段标待核验。"
+  - "分析近6个月政府采购中的财务审计、绩效评价和财务软件项目，说明统计口径、分页覆盖和未核验事项。"
+examples_en:
+  - "Find finance and special-audit procurement notices nationwide from the past 30 calendar days; show only the API's first page with buyer, date, budget basis, and source link."
+  - "Screen Zhejiang tenders for tax assurance, tax advisory, annual tax filings, and bookkeeping; separate service scope from qualifications and flag fields not verified in full text."
+  - "Analyze finance audits, performance evaluation, and financial software procurement over the past six calendar months, stating the metric, page coverage, and verification gaps."
+interface:
+  display_name: "保标·财税审计招采天眼"
+  short_description: "检索财税审计采购，分类服务范围并保留公告依据与核验缺口"
+  default_prompt: "使用 $fiscal-audit-procurement-radar 查找或分析财务、税务、审计采购公告；查询默认全国近30个自然日只看接口第1页，分析默认近6个月并说明样本覆盖，按原文分类保留来源，未核验内容标待核验。"
